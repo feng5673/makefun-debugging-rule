@@ -1,4 +1,6 @@
+"""One-sentence debugging rule: reproduce a flaky failure first, then fix it."""
 import os
+# The rule itself is the entry: 166 characters, one sentence, no extra output.
 RULE = "Reproduce it before you fix it: freeze the seed, clock, and input data until a flaky failure happens every time — a bug you cannot repeat is a bug you will fix twice."
 def main():
     os.makedirs("/output", exist_ok=True)
